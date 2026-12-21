@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "rootDir": "../..", "outDir": "../../dist-electron", "noEmit": false, "lib": ["ES2022", "DOM"] },
+  "include": ["./*.ts", "./*.cts", "../../src/**/*.ts"]
+}

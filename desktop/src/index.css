@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 24% 8%;
+    --foreground: 210 20% 92%;
+    --card: 222 22% 11%;
+    --card-foreground: 210 20% 92%;
+    --primary: 158 64% 46%;
+    --primary-foreground: 222 24% 8%;
+    --secondary: 222 18% 18%;
+    --secondary-foreground: 210 20% 92%;
+    --muted: 222 18% 15%;
+    --muted-foreground: 215 12% 62%;
+    --accent: 222 18% 20%;
+    --accent-foreground: 210 20% 96%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --warn: 38 92% 56%;
+    --ok: 158 64% 46%;
+    --border: 222 16% 22%;
+    --input: 222 16% 22%;
+    --ring: 158 64% 46%;
+    --radius: 0.6rem;
+  }
+  * {
+    @apply border-border;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 8px;
+  }
+}
