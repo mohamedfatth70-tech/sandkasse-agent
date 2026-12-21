@@ -3,9 +3,8 @@
 A security-first coding agent for open-weight models (Ollama, vLLM, any OpenAI-compatible server), with a terminal CLI and an Electron desktop UI.
 
 ## Quick start
-```bash
 Requires Node.js 22 and Ollama. Docker is needed for shell commands.
-
+```bash
 npm install
 npm run dev:cli -- --model qwen3.5:4b --workspace ./workspace --permissions READ,WRITE,EXECUTE
 
