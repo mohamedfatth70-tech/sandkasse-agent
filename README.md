@@ -4,13 +4,11 @@ A security-first coding agent for open-weight models (Ollama, vLLM, any OpenAI-c
 
 ## Quick start
 ```bash
+Requires Node.js 22 and Ollama. Docker is needed for shell commands.
+
 npm install
-cp .env.example .env            # edit provider/model/workspace
-export $(grep -v '^#' .env | xargs)
-npm run dev:cli -- --provider ollama --workspace ./workspace --permissions READ,WRITE,EXECUTE
-npm run dev:cli -- run "do a security audit of this repo"
-npm run desktop                 # builds UI + Electron main, launches the app
-npm test && npm run typecheck
+npm run dev:cli -- --model qwen3.5:4b --workspace ./workspace --permissions READ,WRITE,EXECUTE
+
 ```
 `shell_execute` needs a running Docker daemon; without one it fails closed.
 
